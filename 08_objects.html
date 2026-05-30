@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>objects</title>
+</head>
+<body>
+  <script>
+    /*const product={
+      name:"shirts",
+      price:1090
+    };
+    console.log(product);
+    console.log(product.name);
+    console.log(product.price);
+
+    product.name="cotton shirts";
+    console.log(product);
+
+    product.newproperty=true;
+    console.log(product);
+
+    delete product.newproperty;
+    console.log(product);
+
+    const product2={     // Here,Product2 is an Object //
+      name:'Tshirts',
+      ['delivery-time']:'1 day',
+      rating:{           // -> Rating is defined as Nested object //
+        stars:5,
+        count:40
+      },
+      fun:function func1() {
+        console.log("function inside object")
+      }
+    };
+    console.log(product2);
+    console.log(product2.name);
+    console.log(product2['name']);
+    console.log(product2['delivery-time']);
+    console.log(product2.rating);
+    console.log(product2.fun);
+    product2.fun();
+
+    console.log(typeof console);
+    console.log(typeof console.log);
+
+
+    // Changing JavaScript to JSON syntax//
+    console.log(JSON.stringify(product2));
+
+    //Changing JSON to JavaScript syntax//
+    const jsonstring=JSON.stringify(product2)
+    console.log(JSON.parse(jsonstring));
+    */
+
+    console.log('hello'.length);
+    console.log('hello'.toUpperCase());
+  
+    const object1={
+      name:'hello',
+    };
+    object1.name='Good Job!';
+
+    const object2= object1;
+    console.log(object1);
+    console.log(object2);
+
+    const object3={
+      mesage:'Good Job!',
+    };
+    
+console.log(object3 === object1);
+console.log(object2 === object1);
+
+const object4={
+  mesage: 'Hey Bro!',
+  price:500,
+};
+//const mesage=object.mesage;
+
+             //OR//
+const{mesage,price}=object4;  
+console.log(mesage);  
+console.log(price);
+
+object5={
+  price,
+  //method:function function1(){
+  //  console.log('method');
+  //}
+  method(){
+    console.log('method');     // ->shortend method //
+  }
+};
+console.log(object5);
+object5.method();
+
+
+  </script>
+</body>
+</html>

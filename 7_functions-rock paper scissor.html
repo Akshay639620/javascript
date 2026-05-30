@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=0, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+  <body>
+    <p>
+      ROCK PAPER SCISSOR
+    </p>
+    <button onclick="
+    playgame('rock');
+        ">
+      Rock
+    </button>
+
+    <button onclick="
+    playgame('Paper');
+        ">
+      Paper
+    </button>
+
+    <button onclick="
+    playgame('Scissors');
+    ">
+      Scissor
+    </button>
+
+    <script>
+      function playgame(playermove){
+        const computerMove = pickcomputermove();
+        let result='';
+        if(playermove === 'Scissors')
+            if(computerMove ==='rock')
+            {
+                result='You loose';
+            }
+            else if(computerMove ==='Paper')
+            {
+                result='You win';
+            }
+            else if(computerMove ==='Scissor')
+            {
+                result='tie';
+            }
+        if(playermove === 'Paper')
+            if(computerMove ==='Paper')
+            {
+                result='tie'
+            }
+            else if(computerMove ==='rock')
+            {
+                result=' You win';
+            }
+            else if(computerMove ==='Scissor')
+            {
+                result=' You loose';3
+            }
+        if(playermove === 'rock')
+            if(computerMove ==='Paper')
+            {
+                result=' You loose'
+            }
+            else if(computerMove ==='rock')
+            {
+                result='tie';
+            }
+            else if(computerMove ==='Scissor')
+            {
+                result='You win';3
+            }
+
+        alert(`you picked ${playermove},computer picked ${computerMove},${result}`);
+      }
+
+
+
+        function pickcomputermove(){
+        const random = Math.random();
+        let computerMove='';
+        if(random>=0 && random<1/3){
+            computerMove='rock';
+        }
+        else if(random>=1/3 && random<2/3){
+            computerMove='Paper';
+        }
+        else if(random>=2/3 && random<=1 ){
+        computerMove='Scissor';
+        }
+        return computerMove;
+          }
+        </script>
+  </body>
+</html>

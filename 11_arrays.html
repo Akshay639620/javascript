@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+  </head>
+  <body>
+    <script>
+    /*const myArray=[10,20,30];
+    myArray.push(100);
+    console.log(myArray);
+
+    [1,'hello',2,5,[1,2]];
+    console.log(typeof[1,2]);
+    console.log(Array.isArray([1,2]));
+
+    console.log(myArray.length);
+    myArray[0]=99;
+    console.log(myArray);
+
+    myArray.splice(1,2 );
+    console.log(myArray);*/
+
+        const todoList=["make dinner","say hello", "say gooobye"];
+    for(let i=0;i<todoList.length;i++){
+      console.log(todoList[i]);
+    }
+
+    const nums=[1,2,3];
+    let t=0;
+    for(let i=0;i<nums.length;i++){
+      const num=nums[i];
+      t+=num;
+    }
+    console.log(nums);
+    console.log(t);
+
+    const doubled=[];
+    for(let i=0;i<nums.length;i++){
+      doubled.push(nums[i]*2);
+    }
+    console.log(doubled);
+
+  </script>
+</body>
+</html>

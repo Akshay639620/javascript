@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9d</title>
+</head>
+<body>
+  <input placeholder="Name" class="js-name" onkeydown="
+    console.log(event.key);
+    if(event.key === 'Enter'){
+      get();
+    }">
+  <button onclick="get()">Submit</button>
+  <p class="js-result"></p>
+  <script>
+    function get(){
+      const name=document.querySelector('.js-name');
+      document.querySelector('.js-result').innerHTML=`Your name is :${name.value}`;
+    }
+  </script>
+</body>
+</html>

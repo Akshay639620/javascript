@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DOM Projects</title>
+  <style>
+
+    body{
+  font-family:arial;
+}
+.cost-input{
+  font-size:14px;
+  padding:10px 20px;
+}
+
+.calculate{
+  background-color:rgb(0, 163, 0);
+  color:white;
+  border:none;
+  font-size:15px;
+  padding:12px 10px;
+  cursor:pointer;
+}
+.js-error{
+  font-family:arial;
+  color:red;
+}
+  </style>
+</head>
+
+<body>
+
+  <P>
+    Amazon Shipping Calculator
+  </P>
+  <input placeholder="Cost of order" class="js-cost cost-input" onkeydown=" 
+  console.log(event.key);
+  if(event.key === 'Enter'){
+    calculateTotal();
+  }">
+  <button  class="calculate icon"onclick="calculateTotal();
+  ">Calculate</button>
+  <p class="js-total_cost"></p>
+
+
+  </p>
+
+  <script>
+    function calculateTotal(){
+      const element=document.querySelector('.js-cost');
+      let cost=Number(element.value);
+      document.querySelector('.js-total_cost'),innerHTML='';
+      if(cost<0){
+        const btn=document.querySelector('.js-total_cost');
+        btn.innerHTML=`Error! cost can't be less than 0$`;
+        btn.classList.add('js-error');
+        return;
+      }
+      if(cost<40){
+        cost=cost+10;
+      }
+      document.querySelector('.js-total_cost')
+      .innerHTML=`$${cost}`;
+    }
+
+  </script>
+</body>
+</html>

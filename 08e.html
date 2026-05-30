@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+
+        function isSame(product1,product2){
+      if(product1.price === product2.price 
+      && product1.name === product2.name){
+        return true;
+      }
+      else{ 
+        return false;
+      }
+    }
+
+      const Product1={
+        name:'nike shirt',
+        price:'$400',
+      };
+
+      const Product2={
+        name:'armani shirt',
+        price:'$600',
+      };
+
+      const Product3={
+        name:'nike shirt',
+        price:'$400'
+      };
+      console.log(isSame(Product1,Product2));
+      console.log(isSame(Product1,Product3));
+  </script>
+  </body>
+</html>

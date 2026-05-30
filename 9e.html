@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>9e</title>
+</head>
+<body>
+  <P>
+    Amazon Shipping Calculator
+  </P>
+  <input placeholder="Cost of order" class="js-cost" onkeydown=" 
+  console.log(event.key);
+  if(event.key === 'Enter'){
+    calculateTotal();
+  }">
+  <button onclick="calculateTotal();
+  ">Calculate</button>
+  <p class="js-total_cost"></p>
+
+  <script>
+    function calculateTotal(){
+      const element=document.querySelector('.js-cost');
+      let cost=Number(element.value)*100;
+      if(cost<4000){
+        cost=cost+1000;
+      }
+      document.querySelector('.js-total_cost')
+      .innerHTML=`$${cost/100}`;
+    }
+  </script>
+</body>
+</html>

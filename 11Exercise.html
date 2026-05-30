@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+    // function swapArray(array,n){
+    //   let temp;
+    //   temp=array[0];
+    //   array[0]=array[n-1];
+    //   array[n-1]=temp;
+    //   return array;
+    // }
+    // function lastValue(array,n){
+    //   const lastIndex=n-1;
+    //   return array[lastIndex];
+    // }
+    // const array=[1,20,22,24,5];
+    // let n = array.length;
+    // //array[n-1]=99;
+    // //const element=lastValue(array,n);
+    // swapArray(array,n);
+    // console.log(array);
+
+    // const myarr=[1,2,3,4,5,6,7,8,9,10];
+    // for(let i=1;i<=myarr.length;i++){
+    //   if(i%2==0){
+    //     console.log(i);
+    //   }
+    // }  
+
+    // for(let i=5;i>0;i--){
+    //     console.log(i);
+    //   }
+
+    
+    
+  //   function addOne(arr,n){
+  //     const A=[];
+  //   for(let i=0;i<n;i++){
+  //     A[i]= arr[i]+1;
+  //   }
+  //   return A;
+  // }
+  // const myArr=[1,2,3];
+  // const newArr=[-2,-1,-8];
+  // const n=3;
+  //   console.log(myArr);
+  //   console.log(newArr);
+  // let a=addOne(myArr,3);
+  // let b=addOne(newArr,3);
+  //   console.log(a);
+  //   console.log(b);
+
+  // function addNum(arr,num,n){
+  //     const A=[];
+  //   for(let i=0;i<n;i++){
+  //     A[i]= arr[i]+num;
+  //   }
+  //   return A;
+  // }
+  // const myArr=[1,2,3];
+  // const newArr=[-2,-1,-8];
+  // const n=3;
+  //   console.log(myArr);
+  //   console.log(newArr);
+  // let a=addNum(myArr,3,3);
+  // let b=addNum(newArr,4,3);
+  //   console.log(a);
+  //   console.log(b);
+
+  // function addArrayNum(arr1,arr2,n){
+  //   for(let i=0;i<n;i++){
+  //     arr1[i]= arr1[i]+arr2[i];
+  //   }
+  //   return arr1;
+  // }
+  // const myArr=[1,2,3];
+  // const newArr=[2,4,6];
+  // const n=3;
+  //   console.log(myArr);
+  //   console.log(newArr);
+  // let a=addArrayNum(myArr,newArr,3);
+  //   console.log(a);
+
+  function countPositives(arr,n){
+    let count=0;
+    for(let i=0;i<n;i++){
+    if(arr[i]>0) count++;
+    }
+    return count;
+  }
+  const a=[-1,2,3,4,5,-6];
+  const n=a.length;
+  let b=countPositives(a,n)
+  console.log(b);
+    </script>
+</body>
+</html>
