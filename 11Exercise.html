@@ -86,17 +86,47 @@
   // let a=addArrayNum(myArr,newArr,3);
   //   console.log(a);
 
-  function countPositives(arr,n){
-    let count=0;
-    for(let i=0;i<n;i++){
-    if(arr[i]>0) count++;
+  // function countPositives(arr,n){
+  //   let count=0;
+  //   for(let i=0;i<n;i++){
+  //   if(arr[i]>0) count++;
+  //   }
+  //   return count;
+  // }
+  // const a=[-1,2,3,4,5,-6];
+  // const n=a.length;
+  // let b=countPositives(a,n)
+  // console.log(b);
+
+  // const Arraystr=["search", "hello", "search","good","search"];
+  // function findIndex(array,key){
+  // let index=-1;
+  // for(let i=0;i<array.length;i++){
+  //   if(array[i] === key){
+  //     index = i;
+  //     break;
+  //   }
+  // }
+  // console.log(index);
+  // }
+  // const array=[ "search","good","search","search"];
+  // findIndex(array,"n");
+
+function removeEgg(array,key){
+  const result=[];
+  let index=-1;
+  for(let i=0;i<array.length;i++){
+    if(array[i] === key){
+      continue;
     }
-    return count;
+    result.push(array[i]);
   }
-  const a=[-1,2,3,4,5,-6];
-  const n=a.length;
-  let b=countPositives(a,n)
-  console.log(b);
+  console.log(result); 
+}
+
+const st=['egg','apple','banana','egg','egg']
+removeEgg(st,"egg");
+
     </script>
 </body>
 </html>
